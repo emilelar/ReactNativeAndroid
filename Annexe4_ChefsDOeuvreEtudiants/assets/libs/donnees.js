@@ -1,0 +1,25 @@
+export const liste = [{
+    name: 'Symphonie pastorale',
+    artist: 'Ludwig Beethoven',
+    url: 'https://i.imgur.com/c5HknDm.jpeg',
+    desc: 'Beethoven was a lover of nature who spent a great deal of his time on walks in the country.' 
+          + 'He frequently left Vienna to work in rural locations. He said that the Sixth Symphony is "more the expression of feeling than painting",'
+          + '[5] a point underlined by the title of the first movement.The first sketches of the Pastoral Symphony appeared in 1802. '
+          + 'It was composed simultaneously with Beethovens more famous Fifth Symphony. Both symphonies were premiered in a long and under-rehearsed concert in the Theater at der Wien in Vienna on 22 December 1808. Frank A. D Accone suggested that Beethoven borrowed the programmatic ideas (a shepherds pipe, birds singing, streams flowing, and a thunderstorm) for his five-movement narrative layout from Le Portrait musical de la Nature ou Grande Symphonie, which was composed by Justin Heinrich Knecht (1752–1817) in 1784.'
+  }, {
+    name: 'Symphonie du Nouveau Monde',
+    artist: 'Antonin Dvorak',
+    url: 'https://i.imgur.com/Ua3EOJJ.png',
+    desc: 'Dvořák la compose durant son séjour aux États-Unis (1892-1896) alors qu il travaille comme directeur du Conservatoire de New York et vit sur la Première Avenue de Manhattan. La partition est écrite entre janvier et mai 1893[1]. Le deuxième mouvement est le plus reconnu par la nostalgie qui en émane. Dans un article publié le 15 décembre 1893 dans le New York Herald, Dvořák explique en quoi la musique des peuples natifs d Amérique a influencé sa symphonie[2] : « Je n ai utilisé aucune des mélodies indiennes. J ai simplement écrit des thèmes originaux englobant les particularités de cette musique et, utilisant ces thèmes comme sujets, je les ai développés avec les moyens des rythmes modernes, contrepoints et couleurs orchestrales. » Dans le même article, Dvořák indique qu il considère le deuxième mouvement comme « une étude pour une future œuvre, soit une cantate ou un opéra... qui sera fondée sur Le Chant de Hiawatha de Longfellow » (il n écrivit jamais cette œuvre)[2]. Il précise également que le troisième mouvement scherzo est « inspiré d une scène de fête dans Hiawatha pendant laquelle les Indiens dansent »[2]. Liszt incorporated many themes he had heard in his native western Hungary and which he believed to be folk music, though many were in fact tunes written by members of the Hungarian upper middle class, or by composers such as József Kossovits,[1] often played by Roma (Gypsy) bands. The large scale structure of each was influenced by the verbunkos, a Hungarian dance in several parts, each with a different tempo. Within this structure, Liszt preserved the two main structural elements of typical Gypsy improvisation—the lassan ("slow") and the friska ("fast"). At the same time, Liszt incorporated a number of effects unique to the sound of Gypsy bands, especially the pianistic equivalent of the cimbalom. He also makes much use of the Hungarian gypsy scale.[2] '
+  }, {
+    name: 'Marche hongroise',
+    artist: 'Hector Berlioz',
+    url: 'https://i.imgur.com/30AGuvz.jpeg',
+    desc: 'La Marche de Rákóczi tire son origine du Chant de Rákóczi (en hongrois : Rákóczi-nóta), une mélodie apparue pour la première fois au milieu du XVIIe siècle avec différentes paroles[1]. Les premières paroles largement connues de ce chant sont un poème Kuruc, complainte se plaignant du malheur des Magyars et de l oppression des Habsbourg, et rappelant la mémoire de François II Rákóczi, qui fut à la tête du soulèvement hongrois entre 1703 et 1711, pour préserver son peuple. Bien que la tradition affirme que cette version fût le chant préféré de François II Rákóczi et que son violoniste de cour, Mihály Barna, fût supposé en être le compositeur, les spécialistes tendent à s accorder sur sa création vers 1730 par un ou plusieurs compositeurs anonymes[2]. Cette variante, qui était très populaire au XVIIIe siècle, est devenue un chant folklorique avec plus de 20 versions, et a été chantée même après la révolution hongroise de 1848. Elle a inspiré les poètes Sándor Petőfi, Ferenc Kölcsey et Kálmán Thaly.'
+  }, {
+    name: 'Rhapsodies hongroises',
+    artist: 'Franz Liszt',
+    url: 'https://i.imgur.com/pgCvWDX.jpeg',
+    desc: 'Liszt incorporated many themes he had heard in his native western Hungary and which he believed to be folk music, though many were in fact tunes written by members of the Hungarian upper middle class, or by composers such as József Kossovits,[1] often played by Roma (Gypsy) bands. The large scale structure of each was influenced by the verbunkos, a Hungarian dance in several parts, each with a different tempo. Within this structure, Liszt preserved the two main structural elements of typical Gypsy improvisation—the lassan ("slow") and the friska ("fast"). At the same time, Liszt incorporated a number of effects unique to the sound of Gypsy bands, especially the pianistic equivalent of the cimbalom. He also makes much use of the Hungarian gypsy scale.[2]'
+  } ];
+  
